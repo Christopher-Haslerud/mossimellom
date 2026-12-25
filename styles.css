@@ -316,6 +316,7 @@ h1 em { color: var(--orange); font-weight: 500; }
 .product-card:nth-child(2) .product-art .magnet { background: linear-gradient(180deg, #87b4b1, #e4e6d1 53%, #dfb871 54%, #6f8d69); }
 .product-card:nth-child(3) .product-art .magnet { background: linear-gradient(170deg, #9fbcc1, #e4e9dc 52%, #ad7955 53%, #465f52); }
 .product-card:nth-child(4) .product-art .magnet { background: linear-gradient(170deg, #d5a77d, #f1d8ac 51%, #859b8a 52%, #405e54); }
+.product-card:nth-child(2) .product-art .magnet--photo { background: transparent; }
 .tag {
   position: absolute;
   top: 14px;
